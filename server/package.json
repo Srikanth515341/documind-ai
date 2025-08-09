@@ -1,0 +1,36 @@
+{
+  "name": "documind-ai-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev"
+  },
+  "dependencies": {
+    "@fastify/cors": "^8.5.0",
+    "@fastify/jwt": "^7.2.4",
+    "@fastify/multipart": "^7.7.3",
+    "@fastify/swagger": "^8.15.0",
+    "@fastify/swagger-ui": "^1.10.2",
+    "@prisma/client": "^5.15.1",
+    "axios": "^1.11.0",
+    "bcrypt": "^5.1.1",
+    "fastify": "^4.29.1",
+    "mammoth": "^1.10.0",
+    "pdf-parse": "^1.1.1",
+    "pg": "^8.12.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^5.0.0",
+    "@types/node": "^20.12.12",
+    "@types/pdf-parse": "^1.1.5",
+    "prisma": "^5.15.1",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.4.5"
+  }
+}
